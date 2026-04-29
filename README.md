@@ -97,5 +97,6 @@ This project is released under the MIT License. See `LICENSE` for the license te
 
 ## Acknowledgements
 
-This project was developed with assistance from OpenAI's ChatGPT for code generation, refactoring, and documentation support.
+This project was developed with assistance from OpenAI's ChatGPT for implementation, refactoring, testing, and documentation support. The design choices, scientific scope, and final review are the responsibility of the repository author.
+
 
