@@ -578,7 +578,7 @@ header{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;
 </section>
 </div>
 <section class="method-explain">
-<b>General method:</b> redshift inputs are converted to an angular diameter distance in the selected FLRW cosmology. FLRW means Friedmann-Lemaitre-Robertson-Walker: the standard large-scale model of a homogeneous and isotropic expanding universe. The app numerically integrates the expansion history using radiation, matter, curvature, and lambda terms, then converts angle and distance with l = theta D_A. The exact method uses Simpson integration for stable numerical accuracy.
+<b>Calculation notes:</b> Astro Converter uses standard astronomy and physics relations. The angular-size tool uses either local trigonometry, tan(theta / 2) = l / (2D), or an FLRW cosmology, where Friedmann-Lemaitre-Robertson-Walker describes a homogeneous and isotropic expanding universe. For FLRW distances, the app integrates the expansion history using radiation, matter, curvature, and lambda terms, then applies l = theta D_A. Distance-unit conversions use fixed physical constants, frequency redshift uses nu_obs = nu_rest / (1 + z), and frequency-wavelength conversion uses lambda = c / nu. Spectral bands are approximate labels for quick observing context; see SOURCES.md for provenance.
 </section>
 </main>
 <script>
