@@ -94,3 +94,8 @@ Additional endpoints are available at `/api/unit`, `/api/redshift-frequency`, an
 ## License and provenance
 
 This project is released under the MIT License. See `LICENSE` for the license text and `SOURCES.md` for calculation provenance and scientific sources.
+
+## Acknowledgements
+
+This project was developed with assistance from OpenAI's ChatGPT for code generation, refactoring, and documentation support.
+
